@@ -1,6 +1,6 @@
 <?php
 session_start();
-if(!empty($_SESSION['code_login'])){
+if (!empty($_SESSION['code_login'])) {
     header('Location:main.php');
 }
 if (!empty($_POST['user'])) {
